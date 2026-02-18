@@ -1,0 +1,7 @@
+*.pyc
+venv/
+.venv/
+
+.claude/
+.mcp.json
+CLAUDE.md

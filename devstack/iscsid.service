@@ -1,0 +1,10 @@
+[Unit]
+Description=No-op iSCSI override (Cinder disabled)
+
+[Service]
+Type=oneshot
+ExecStart=/bin/true
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

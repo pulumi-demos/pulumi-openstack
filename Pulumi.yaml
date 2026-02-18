@@ -1,0 +1,10 @@
+name: pulumi-openstack
+description: A Python Pulumi program that deploys resources to OpenStack
+runtime:
+  name: python
+  options:
+    toolchain: uv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python

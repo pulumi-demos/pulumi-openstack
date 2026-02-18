@@ -1,0 +1,8 @@
+config:
+  openstack:authUrl: http://127.0.0.1/identity/v3
+  openstack:userName: admin
+  openstack:password:
+    secure: AAABAIn5zRQxQBo12/OAKd/1vJQ17J2m6LfGnL08CLW6yw4e5Ms3YSI=
+  openstack:tenantName: admin
+  openstack:region: RegionOne
+  openstack:insecure: "true"
